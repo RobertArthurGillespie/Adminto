@@ -1,0 +1,513 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Adminto
+build_property.RootNamespace = Adminto
+build_property.ProjectDir = C:\Users\Rober\source\repos\Adminto-Blazor_v1.0\Adminto\Adminto\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Rober\source\repos\Adminto-Blazor_v1.0\Adminto\Adminto
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/BaseLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcQmFzZUxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/HorizontalLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcSG9yaXpvbnRhbExheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/Partials/Customizer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUGFydGlhbHNcQ3VzdG9taXplci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/Partials/Footer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUGFydGlhbHNcRm9vdGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/Partials/HorizontalNav.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUGFydGlhbHNcSG9yaXpvbnRhbE5hdi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/Partials/PageBreadcrumb.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUGFydGlhbHNcUGFnZUJyZWFkY3J1bWIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/Partials/Sidenav.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUGFydGlhbHNcU2lkZW5hdi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/Partials/Topbar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUGFydGlhbHNcVG9wYmFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Layout/VerticalLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcVmVydGljYWxMYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Calendar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXENhbGVuZGFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Chat.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXENoYXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Email.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXEVtYWlsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/FileManager.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXEZpbGVNYW5hZ2VyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Invoice/Create.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXEludm9pY2VcQ3JlYXRlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Invoice/Details.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXEludm9pY2VcRGV0YWlscy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Invoice/Invoices.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXEludm9pY2VcSW52b2ljZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Projects.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXFByb2plY3RzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Tasks/Details.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXFRhc2tzXERldGFpbHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Tasks/Kanban.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXFRhc2tzXEthbmJhbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Users/Contacts.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXFVzZXJzXENvbnRhY3RzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Apps/Users/Profile.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBcHBzXFVzZXJzXFByb2ZpbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/ConfirmMail.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXENvbmZpcm1NYWlsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/CreatePassword.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXENyZWF0ZVBhc3N3b3JkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/LockScreen.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXExvY2tTY3JlZW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXExvZ2luLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/LoginWithPin.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXExvZ2luV2l0aFBpbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/Logout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXExvZ291dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/Register.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXFJlZ2lzdGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Auth/ResetPassword.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBdXRoXFJlc2V0UGFzc3dvcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Area.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQXJlYS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Bar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQmFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Boxplot.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQm94cGxvdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Bubble.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQnViYmxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Candlestick.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQ2FuZGxlc3RpY2sucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Column.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQ29sdW1uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Funnel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcRnVubmVsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Heatmap.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcSGVhdG1hcC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Line.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcTGluZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Mixed.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcTWl4ZWQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Pie.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcUGllLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/PolarArea.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcUG9sYXJBcmVhLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Radar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcUmFkYXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Radialbar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcUmFkaWFsYmFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Scatter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcU2NhdHRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Slope.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcU2xvcGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Sparklines.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcU3BhcmtsaW5lcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Timeline.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcVGltZWxpbmUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Charts/Treemap.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcVHJlZW1hcC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Dashboard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xEYXNoYm9hcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/400.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclw0MDAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/401.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclw0MDEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/403.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclw0MDMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/404.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclw0MDQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/404Alt.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclw0MDRBbHQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/500.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclw1MDAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Error/ServiceUnavailable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvclxTZXJ2aWNlVW5hdmFpbGFibGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/ExtendedUI/Dragula.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFeHRlbmRlZFVJXERyYWd1bGEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/ExtendedUI/Scrollbar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFeHRlbmRlZFVJXFNjcm9sbGJhci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/ExtendedUI/Sweetalerts.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFeHRlbmRlZFVJXFN3ZWV0YWxlcnRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Editors.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xFZGl0b3JzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Elements.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xFbGVtZW50cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Fileuploads.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xGaWxldXBsb2Fkcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Inputmask.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xJbnB1dG1hc2sucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Layouts.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xMYXlvdXRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Picker.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xQaWNrZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/RangeSlider.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xSYW5nZVNsaWRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Select.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xTZWxlY3QucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Validation.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xWYWxpZGF0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Forms/Wizard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xGb3Jtc1xXaXphcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Icons/Remix.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJY29uc1xSZW1peC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Icons/Solar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJY29uc1xTb2xhci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Icons/Tabler.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJY29uc1xUYWJsZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/Compact.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXENvbXBhY3QucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/Detached.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXERldGFjaGVkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/Full.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXEZ1bGwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/FullScreen.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXEZ1bGxTY3JlZW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/Horizontal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXEhvcml6b250YWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/Hover.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXEhvdmVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Layouts/IconView.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMYXlvdXRzXEljb25WaWV3LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Maps/Google.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNYXBzXEdvb2dsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Maps/Leaflet.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNYXBzXExlYWZsZXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Maps/Vector.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNYXBzXFZlY3Rvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/ComingSoon.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xDb21pbmdTb29uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/FAQ.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xGQVEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/Maintenance.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xNYWludGVuYW5jZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/Pricing.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xQcmljaW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/Starter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xTdGFydGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/TermsAndConditions.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xUZXJtc0FuZENvbmRpdGlvbnMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Pages/Timeline.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQYWdlc1xUaW1lbGluZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Tables/Basic.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUYWJsZXNcQmFzaWMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Tables/Datatable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUYWJsZXNcRGF0YXRhYmxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Tables/Gridjs.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xUYWJsZXNcR3JpZGpzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Accordions.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxBY2NvcmRpb25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Alerts.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxBbGVydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Avatars.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxBdmF0YXJzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Badges.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxCYWRnZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Breadcrumb.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxCcmVhZGNydW1iLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Buttons.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxCdXR0b25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Cards.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxDYXJkcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Carousel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxDYXJvdXNlbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Collapse.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxDb2xsYXBzZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Dropdowns.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxEcm9wZG93bnMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/EmbedVideo.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxFbWJlZFZpZGVvLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Grid.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxHcmlkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Links.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxMaW5rcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/ListGroup.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxMaXN0R3JvdXAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Modals.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxNb2RhbHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Notifications.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxOb3RpZmljYXRpb25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Offcanvas.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxPZmZjYW52YXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Pagination.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxQYWdpbmF0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Placeholders.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxQbGFjZWhvbGRlcnMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Popovers.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxQb3BvdmVycy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Progress.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxQcm9ncmVzcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Ratios.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxSYXRpb3MucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Spinners.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxTcGlubmVycy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Tabs.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxUYWJzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Tooltips.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxUb29sdGlwcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Typography.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxUeXBvZ3JhcGh5LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/UI/Utilities.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xVSVxVdGlsaXRpZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Pages/Widgets.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xXaWRnZXRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Rober/source/repos/Adminto-Blazor_v1.0/Adminto/Adminto/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
